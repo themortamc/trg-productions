@@ -19,12 +19,14 @@
 
   /* triángulo punteado: el motivo de la marca */
   .tri { width:100%; height:100%; overflow:visible; }
+  .ticker svg { width:1.6em; height:.9em; }
+  .brand .tri path, .ticker .tri path { stroke-width:2 !important; stroke-dasharray:5 3 !important; }
   .tri path { fill:none; stroke:currentColor; stroke-width:3; stroke-dasharray:12 9; vector-effect:non-scaling-stroke; }
 
   header { position:sticky; top:0; z-index:10; background:rgba(5,6,8,.85); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
   header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
   .brand { display:flex; align-items:center; gap:12px; font-size:20px; letter-spacing:0; }
-  .brand svg { width:30px; height:26px; }
+  .brand svg { width:44px; height:26px; }
   .brand small { font-weight:600; font-size:11px; letter-spacing:.3em; color:var(--mut); }
   nav { display:flex; gap:28px; font-size:14px; }
   nav a:hover { color:var(--gold); }
@@ -109,7 +111,7 @@
 <header>
   <div class="wrap">
     <a href="#" class="brand" aria-label="TRG Productions, inicio">
-      <svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg>
+      <svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg>
       TRG <small>Productions</small>
     </a>
     <nav>
@@ -139,7 +141,7 @@
   </section>
 
   <div class="ticker smoke" aria-hidden="true">
-    <div>Trap <b>△</b> Reggaetón <b>△</b> RKT <b>△</b> Drill <b>△</b> R&amp;B <b>△</b> Pop urbano <b>△</b> Cumbia <b>△</b> Trap <b>△</b> Reggaetón <b>△</b> RKT <b>△</b> Drill <b>△</b> R&amp;B <b>△</b> Pop urbano <b>△</b> Cumbia <b>△</b></div>
+    <div>Trap <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Reggaetón <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> RKT <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Drill <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> R&amp;B <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Pop urbano <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Cumbia <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Trap <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Reggaetón <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> RKT <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Drill <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> R&amp;B <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Pop urbano <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b> Cumbia <b><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></b></div>
   </div>
 
   <section id="lanzamientos">
@@ -150,10 +152,10 @@
       </div>
       <!-- Reemplazar con portadas y links reales -->
       <div class="releases">
-        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
-        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
-        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>EP · 2027</small></a>
-        <a class="rel" href="#"><div class="cover" style="color:var(--gold)"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>EP · 2027</small></a>
+        <a class="rel" href="#"><div class="cover" style="color:var(--gold)"><svg class="tri" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 24 L8 2 L42 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
       </div>
     </div>
   </section>
