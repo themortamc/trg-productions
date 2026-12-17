@@ -7,7 +7,7 @@
 <meta name="description" content="TRG PRODUCTIONS: sello independiente y productora. Producción, beats, grabación, mezcla y master, y lanzamientos para artistas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#050608; --fg:#f4f2ee; --mut:#8d929c; --line:#1b1e24; --blue:#1d5bb8; --gold:#b8964f; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -15,7 +15,7 @@
   body { background:var(--bg); color:var(--fg); font:16px/1.6 Archivo, system-ui, sans-serif; }
   a { color:inherit; text-decoration:none; }
   .wrap { width:min(1200px, 92vw); margin:0 auto; }
-  h1, h2, h3, .brand { font-family:Montserrat, sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.02em; line-height:.92; }
+  h1, h2, h3, .brand { font-family:Unbounded, sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.02em; line-height:1.08; }
 
   /* triángulo punteado: el motivo de la marca */
   .tri { width:100%; height:100%; overflow:visible; }
@@ -30,32 +30,32 @@
   .brand small { font-weight:600; font-size:11px; letter-spacing:.3em; color:var(--mut); }
   nav { display:flex; gap:28px; font-size:14px; }
   nav a:hover { color:var(--gold); }
-  .btn { display:inline-block; background:var(--fg); color:#000; font:800 14px Montserrat, sans-serif; text-transform:uppercase; letter-spacing:.06em; padding:16px 28px; border:0; cursor:pointer; transition:transform .15s, background .15s; }
+  .btn { display:inline-block; background:var(--fg); color:#000; font:800 14px Unbounded, sans-serif; text-transform:uppercase; letter-spacing:.06em; padding:16px 28px; border:0; cursor:pointer; transition:transform .15s, background .15s; }
   .btn:hover { transform:translateY(-2px); background:#fff; }
   .btn.ghost { background:none; color:var(--fg); border:1px solid #3a3f48; }
   .btn.ghost:hover { border-color:var(--gold); }
 
   .hero { min-height:calc(100vh - 68px); display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:5vw; padding:64px 0; }
-  .hero h1 { font-size:clamp(48px, 7.4vw, 112px); animation:up .9s cubic-bezier(.2,.7,.2,1) both; }
+  .hero h1 { font-size:clamp(38px, 5.6vw, 84px); animation:up .9s cubic-bezier(.2,.7,.2,1) both; }
   .hero h1 span { display:block; color:var(--mut); }
   .hero p { max-width:480px; color:var(--mut); font-size:18px; margin:28px 0 36px; animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both; }
   .hero .ctas { display:flex; gap:14px; flex-wrap:wrap; animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both; }
   .photo { position:relative; animation:fade 1.4s .2s both; }
   .photo img { display:block; width:100%; aspect-ratio:600/770; object-fit:cover; filter:saturate(.9) contrast(1.05); }
   .photo::after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 0 1px var(--gold); pointer-events:none; }
-  .photo figcaption { position:absolute; left:-20px; bottom:28px; background:var(--bg); border:1px solid var(--gold); color:var(--gold); padding:8px 16px; font:600 11px Montserrat, sans-serif; letter-spacing:.3em; text-transform:uppercase; }
+  .photo figcaption { position:absolute; left:-20px; bottom:28px; background:var(--bg); border:1px solid var(--gold); color:var(--gold); padding:8px 16px; font:600 11px Unbounded, sans-serif; letter-spacing:.3em; text-transform:uppercase; }
   @keyframes up { from { opacity:0; transform:translateY(40px); } }
   @keyframes fade { from { opacity:0; } }
 
   .smoke { background:linear-gradient(rgba(5,6,8,.35), rgba(5,6,8,.55)), url(img/humo.jpg) center/cover; }
   .ticker { border-block:1px solid var(--gold); overflow:hidden; white-space:nowrap; padding:18px 0; }
-  .ticker div { display:inline-block; animation:scroll 40s linear infinite; font:900 26px Montserrat, sans-serif; text-transform:uppercase; }
+  .ticker div { display:inline-block; animation:scroll 40s linear infinite; font:900 26px Unbounded, sans-serif; text-transform:uppercase; }
   .ticker b { color:var(--gold); margin:0 22px; font-weight:400; }
   @keyframes scroll { to { transform:translateX(-50%); } }
 
   section { padding:120px 0; }
   .head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:56px; flex-wrap:wrap; }
-  .head h2 { font-size:clamp(40px, 6.5vw, 88px); }
+  .head h2 { font-size:clamp(34px, 5.2vw, 72px); }
   .head p { color:var(--mut); max-width:380px; }
 
   .releases { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:24px; }
@@ -70,20 +70,20 @@
   .services { border-top:1px solid var(--line); }
   .svc { display:grid; grid-template-columns:80px 1fr 1.2fr auto; gap:24px; align-items:baseline; padding:36px 0; border-bottom:1px solid var(--line); transition:padding .25s; }
   .svc:hover { padding-left:12px; }
-  .svc .n { color:var(--gold); font:600 13px Montserrat, sans-serif; letter-spacing:.2em; }
+  .svc .n { color:var(--gold); font:600 13px Unbounded, sans-serif; letter-spacing:.2em; }
   .svc h3 { font-size:32px; }
   .svc p { color:var(--mut); }
   .svc .p { font-weight:700; white-space:nowrap; }
 
   .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1px; background:var(--line); border:1px solid var(--line); }
   .step { background:var(--bg); padding:36px 28px; }
-  .step b { font:900 56px Montserrat, sans-serif; color:var(--gold); }
+  .step b { font:900 56px Unbounded, sans-serif; color:var(--gold); }
   .step h3 { font-size:22px; margin:12px 0 8px; }
   .step p { color:var(--mut); font-size:15px; }
 
   .contact .panel { background:var(--bg); border:1px solid var(--gold); padding:clamp(28px, 5vw, 64px); }
   form { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  label { display:flex; flex-direction:column; gap:8px; font:600 11px Montserrat, sans-serif; letter-spacing:.2em; text-transform:uppercase; color:var(--mut); }
+  label { display:flex; flex-direction:column; gap:8px; font:600 11px Unbounded, sans-serif; letter-spacing:.2em; text-transform:uppercase; color:var(--mut); }
   input, select, textarea { font:16px Archivo, sans-serif; padding:14px; background:#0c0e12; border:1px solid #2a2e36; color:var(--fg); letter-spacing:0; text-transform:none; }
   input:focus, select:focus, textarea:focus { outline:2px solid var(--gold); outline-offset:1px; }
   .full { grid-column:1 / -1; }
