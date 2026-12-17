@@ -4,95 +4,115 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TRG PRODUCTIONS — Sello y productora musical</title>
-<meta name="description" content="TRG PRODUCTIONS: sello independiente y productora. Producción, beats, mezcla y master, y lanzamientos para artistas.">
+<meta name="description" content="TRG PRODUCTIONS: sello independiente y productora. Producción, beats, grabación, mezcla y master, y lanzamientos para artistas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#0a0a0a; --fg:#f2f0eb; --mut:#8a8780; --line:#222; --acc:#e4ff3a; }
+  :root { --bg:#050608; --fg:#f4f2ee; --mut:#8d929c; --line:#1b1e24; --blue:#1d5bb8; --gold:#b8964f; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
   body { background:var(--bg); color:var(--fg); font:16px/1.6 Archivo, system-ui, sans-serif; }
   a { color:inherit; text-decoration:none; }
   .wrap { width:min(1200px, 92vw); margin:0 auto; }
-  h1, h2, h3, .brand { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.01em; line-height:.95; }
+  h1, h2, h3, .brand { font-family:Montserrat, sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.02em; line-height:.92; }
 
-  header { position:sticky; top:0; z-index:10; background:rgba(10,10,10,.85); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
-  .brand { font-size:24px; }
-  .brand span { color:var(--acc); }
+  /* triángulo punteado: el motivo de la marca */
+  .tri { width:100%; height:100%; overflow:visible; }
+  .tri path { fill:none; stroke:currentColor; stroke-width:3; stroke-dasharray:12 9; vector-effect:non-scaling-stroke; }
+
+  header { position:sticky; top:0; z-index:10; background:rgba(5,6,8,.85); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .brand { display:flex; align-items:center; gap:12px; font-size:20px; letter-spacing:0; }
+  .brand svg { width:30px; height:26px; }
+  .brand small { font-weight:600; font-size:11px; letter-spacing:.3em; color:var(--mut); }
   nav { display:flex; gap:28px; font-size:14px; }
-  nav a:hover { color:var(--acc); }
-  .btn { display:inline-block; background:var(--acc); color:#000; font-weight:700; padding:14px 26px; border-radius:2px; transition:transform .15s; border:0; cursor:pointer; font-size:15px; }
-  .btn:hover { transform:translateY(-2px); }
-  .btn.ghost { background:none; color:var(--fg); border:1px solid #444; }
+  nav a:hover { color:var(--gold); }
+  .btn { display:inline-block; background:var(--fg); color:#000; font:800 14px Montserrat, sans-serif; text-transform:uppercase; letter-spacing:.06em; padding:16px 28px; border:0; cursor:pointer; transition:transform .15s, background .15s; }
+  .btn:hover { transform:translateY(-2px); background:#fff; }
+  .btn.ghost { background:none; color:var(--fg); border:1px solid #3a3f48; }
+  .btn.ghost:hover { border-color:var(--gold); }
 
-  .hero { min-height:calc(100vh - 64px); display:flex; flex-direction:column; justify-content:flex-end; padding:0 0 9vh; position:relative; overflow:hidden; }
-  .hero::before { content:"TRG"; position:absolute; right:-4vw; top:4vh; font-family:Anton, sans-serif; font-size:42vw; line-height:.8; color:transparent; -webkit-text-stroke:1px #1d1d1d; pointer-events:none; }
-  .hero h1 { font-size:clamp(56px, 11vw, 168px); position:relative; animation:up .9s cubic-bezier(.2,.7,.2,1) both; }
-  .hero h1 em { font-style:normal; color:var(--acc); }
-  .hero p { max-width:520px; color:var(--mut); font-size:18px; margin:28px 0 36px; position:relative; animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both; }
-  .hero .ctas { display:flex; gap:14px; flex-wrap:wrap; position:relative; animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both; }
+  .hero { min-height:calc(100vh - 68px); display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:5vw; padding:64px 0; }
+  .hero h1 { font-size:clamp(48px, 7.4vw, 112px); animation:up .9s cubic-bezier(.2,.7,.2,1) both; }
+  .hero h1 span { display:block; color:var(--mut); }
+  .hero p { max-width:480px; color:var(--mut); font-size:18px; margin:28px 0 36px; animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both; }
+  .hero .ctas { display:flex; gap:14px; flex-wrap:wrap; animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both; }
+  .photo { position:relative; animation:fade 1.4s .2s both; }
+  .photo img { display:block; width:100%; aspect-ratio:600/770; object-fit:cover; filter:saturate(.9) contrast(1.05); }
+  .photo::after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 0 1px var(--gold); pointer-events:none; }
+  .photo figcaption { position:absolute; left:-20px; bottom:28px; background:var(--bg); border:1px solid var(--gold); color:var(--gold); padding:8px 16px; font:600 11px Montserrat, sans-serif; letter-spacing:.3em; text-transform:uppercase; }
   @keyframes up { from { opacity:0; transform:translateY(40px); } }
+  @keyframes fade { from { opacity:0; } }
 
-  .marquee { border-block:1px solid var(--line); overflow:hidden; white-space:nowrap; padding:18px 0; }
-  .marquee div { display:inline-block; animation:scroll 30s linear infinite; font-family:Anton, sans-serif; font-size:28px; text-transform:uppercase; color:var(--mut); }
-  .marquee b { color:var(--acc); font-weight:400; margin:0 24px; }
+  .smoke { background:linear-gradient(rgba(5,6,8,.35), rgba(5,6,8,.55)), url(img/humo.jpg) center/cover; }
+  .ticker { border-block:1px solid var(--gold); overflow:hidden; white-space:nowrap; padding:18px 0; }
+  .ticker div { display:inline-block; animation:scroll 40s linear infinite; font:900 26px Montserrat, sans-serif; text-transform:uppercase; }
+  .ticker b { color:var(--gold); margin:0 22px; font-weight:400; }
   @keyframes scroll { to { transform:translateX(-50%); } }
 
   section { padding:120px 0; }
   .head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:56px; flex-wrap:wrap; }
-  .head h2 { font-size:clamp(44px, 7vw, 96px); }
+  .head h2 { font-size:clamp(40px, 6.5vw, 88px); }
   .head p { color:var(--mut); max-width:380px; }
+  .kicker { display:block; font:600 11px Montserrat, sans-serif; letter-spacing:.3em; color:var(--gold); text-transform:uppercase; margin-bottom:16px; }
 
-  .releases { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; }
-  .rel .cover { aspect-ratio:1; display:grid; place-items:center; font-family:Anton, sans-serif; font-size:64px; color:#000; transition:filter .3s; }
-  .rel:hover .cover { filter:brightness(1.15); }
-  .rel h3 { font-size:24px; margin-top:16px; }
+  .releases { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:24px; }
+  .rel .cover { aspect-ratio:1; position:relative; display:grid; place-items:center; background:linear-gradient(rgba(5,6,8,.25), rgba(5,6,8,.6)), url(img/humo.jpg) center/cover; border:1px solid var(--line); transition:border-color .3s; padding:22%; }
+  .rel:nth-child(2) .cover { background-position:left; }
+  .rel:nth-child(3) .cover { background-position:right; }
+  .rel:nth-child(4) .cover { background:#000; }
+  .rel:hover .cover { border-color:var(--gold); }
+  .rel h3 { font-size:20px; margin-top:16px; }
   .rel small { color:var(--mut); }
 
   .services { border-top:1px solid var(--line); }
   .svc { display:grid; grid-template-columns:80px 1fr 1.2fr auto; gap:24px; align-items:baseline; padding:36px 0; border-bottom:1px solid var(--line); transition:padding .25s; }
   .svc:hover { padding-left:12px; }
-  .svc .n { color:var(--mut); font-size:14px; }
-  .svc h3 { font-size:36px; }
+  .svc .n { color:var(--gold); font:600 13px Montserrat, sans-serif; letter-spacing:.2em; }
+  .svc h3 { font-size:32px; }
   .svc p { color:var(--mut); }
-  .svc .p { font-weight:700; color:var(--acc); white-space:nowrap; }
+  .svc .p { font-weight:700; white-space:nowrap; }
 
   .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1px; background:var(--line); border:1px solid var(--line); }
   .step { background:var(--bg); padding:36px 28px; }
-  .step b { font-family:Anton, sans-serif; font-size:56px; color:var(--acc); font-weight:400; }
-  .step h3 { font-size:24px; margin:12px 0 8px; }
+  .step b { font:900 56px Montserrat, sans-serif; color:var(--gold); }
+  .step h3 { font-size:22px; margin:12px 0 8px; }
   .step p { color:var(--mut); font-size:15px; }
 
-  .contact { background:var(--acc); color:#000; }
-  .contact .head p { color:#333; }
+  .contact .panel { background:var(--bg); border:1px solid var(--gold); padding:clamp(28px, 5vw, 64px); }
   form { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  label { display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; }
-  input, select, textarea { font:inherit; font-size:16px; padding:14px; background:transparent; border:1px solid #000; border-radius:2px; color:#000; text-transform:none; letter-spacing:0; font-weight:400; }
-  input:focus, select:focus, textarea:focus { outline:2px solid #000; outline-offset:2px; }
+  label { display:flex; flex-direction:column; gap:8px; font:600 11px Montserrat, sans-serif; letter-spacing:.2em; text-transform:uppercase; color:var(--mut); }
+  input, select, textarea { font:16px Archivo, sans-serif; padding:14px; background:#0c0e12; border:1px solid #2a2e36; color:var(--fg); letter-spacing:0; text-transform:none; }
+  input:focus, select:focus, textarea:focus { outline:2px solid var(--gold); outline-offset:1px; }
   .full { grid-column:1 / -1; }
   textarea { min-height:120px; resize:vertical; }
-  .contact .btn { background:#000; color:var(--acc); justify-self:start; }
+  form .btn { justify-self:start; }
 
-  footer { padding:48px 0; color:var(--mut); font-size:14px; }
+  footer { padding:48px 0; color:var(--mut); font-size:14px; border-top:1px solid var(--line); }
   footer .wrap { display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
   footer nav { gap:20px; }
 
-  @media (max-width:760px) {
+  @media (max-width:860px) {
     header nav { display:none; }
+    .hero { grid-template-columns:1fr; padding-top:40px; }
+    .photo { max-width:420px; }
+    .photo figcaption { left:12px; }
     .svc { grid-template-columns:1fr; gap:8px; }
     form { grid-template-columns:1fr; }
     section { padding:80px 0; }
   }
-  @media (prefers-reduced-motion:reduce) { *, *::before { animation:none !important; transition:none !important; } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a href="#" class="brand">TRG <span>Productions</span></a>
+    <a href="#" class="brand" aria-label="TRG Productions, inicio">
+      <svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg>
+      TRG <small>Productions</small>
+    </a>
     <nav>
       <a href="#lanzamientos">Lanzamientos</a>
       <a href="#servicios">Servicios</a>
@@ -103,33 +123,38 @@
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap">
-      <h1>Sonido que<br>se <em>escucha</em><br>distinto.</h1>
-      <p>Sello independiente y productora. Hacemos beats, producimos, mezclamos y lanzamos música de artistas que van en serio.</p>
+  <section class="hero wrap">
+    <div>
+      <span class="kicker">Sello independiente · Productora</span>
+      <h1>Smoking kills.<span>No vivir de tu sueño también.</span></h1>
+      <p>Hacemos beats, producimos, grabamos, mezclamos y lanzamos música de artistas que van en serio.</p>
       <div class="ctas">
         <a href="#contratar" class="btn">Contratar una producción</a>
         <a href="#lanzamientos" class="btn ghost">Escuchar lanzamientos</a>
       </div>
     </div>
+    <figure class="photo">
+      <img src="img/estudio.jpg" alt="Micrófono de condensador con antipop en el estudio de TRG" width="600" height="770">
+      <figcaption>Estudio TRG</figcaption>
+    </figure>
   </section>
 
-  <div class="marquee" aria-hidden="true">
-    <div>Trap <b>✦</b> Reggaetón <b>✦</b> RKT <b>✦</b> Drill <b>✦</b> R&amp;B <b>✦</b> Pop urbano <b>✦</b> Cumbia <b>✦</b> Trap <b>✦</b> Reggaetón <b>✦</b> RKT <b>✦</b> Drill <b>✦</b> R&amp;B <b>✦</b> Pop urbano <b>✦</b> Cumbia <b>✦</b></div>
+  <div class="ticker smoke" aria-hidden="true">
+    <div>Trap <b>△</b> Reggaetón <b>△</b> RKT <b>△</b> Drill <b>△</b> R&amp;B <b>△</b> Pop urbano <b>△</b> Cumbia <b>△</b> Trap <b>△</b> Reggaetón <b>△</b> RKT <b>△</b> Drill <b>△</b> R&amp;B <b>△</b> Pop urbano <b>△</b> Cumbia <b>△</b></div>
   </div>
 
   <section id="lanzamientos">
     <div class="wrap">
       <div class="head">
-        <h2>Lanzamientos</h2>
+        <div><span class="kicker">Catálogo</span><h2>Lanzamientos</h2></div>
         <p>Lo último que salió del estudio. Escuchalo en todas las plataformas.</p>
       </div>
       <!-- Reemplazar con portadas y links reales -->
       <div class="releases">
-        <a class="rel" href="#"><div class="cover" style="background:#e4ff3a">01</div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
-        <a class="rel" href="#"><div class="cover" style="background:#ff5a36">02</div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
-        <a class="rel" href="#"><div class="cover" style="background:#9b8cff">03</div><h3>Próximo lanzamiento</h3><small>EP · 2027</small></a>
-        <a class="rel" href="#"><div class="cover" style="background:#f2f0eb">04</div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
+        <a class="rel" href="#"><div class="cover"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>EP · 2027</small></a>
+        <a class="rel" href="#"><div class="cover" style="color:var(--gold)"><svg class="tri" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 24 L8 2 L28 24 Z"/></svg></div><h3>Próximo lanzamiento</h3><small>Single · 2027</small></a>
       </div>
     </div>
   </section>
@@ -137,7 +162,7 @@
   <section id="servicios">
     <div class="wrap">
       <div class="head">
-        <h2>Servicios</h2>
+        <div><span class="kicker">Qué hacemos</span><h2>Servicios</h2></div>
         <p>Desde la primera idea hasta que tu tema está en Spotify.</p>
       </div>
       <div class="services">
@@ -153,7 +178,7 @@
   <section id="proceso">
     <div class="wrap">
       <div class="head">
-        <h2>Cómo trabajamos</h2>
+        <div><span class="kicker">Proceso</span><h2>Cómo trabajamos</h2></div>
         <p>Simple y sin vueltas.</p>
       </div>
       <div class="steps">
@@ -165,28 +190,30 @@
     </div>
   </section>
 
-  <section id="contratar" class="contact">
+  <section id="contratar" class="contact smoke">
     <div class="wrap">
-      <div class="head">
-        <h2>Contratar</h2>
-        <p>Completá el formulario y te respondemos con un presupuesto.</p>
+      <div class="panel">
+        <div class="head">
+          <div><span class="kicker">Tu próximo tema</span><h2>Contratar</h2></div>
+          <p>Completá el formulario y te respondemos con un presupuesto.</p>
+        </div>
+        <form id="form">
+          <label>Nombre artístico<input name="nombre" required autocomplete="name"></label>
+          <label>Email o WhatsApp<input name="contacto" required></label>
+          <label>Servicio
+            <select name="servicio">
+              <option>Producción completa</option>
+              <option>Beat</option>
+              <option>Grabación</option>
+              <option>Mezcla y master</option>
+              <option>Lanzamiento con el sello</option>
+            </select>
+          </label>
+          <label>Género<input name="genero" placeholder="Trap, RKT, R&amp;B…"></label>
+          <label class="full">Contanos tu proyecto<textarea name="mensaje" required placeholder="Idea, referencias, fechas…"></textarea></label>
+          <button class="btn" type="submit">Enviar consulta</button>
+        </form>
       </div>
-      <form id="form">
-        <label>Nombre artístico<input name="nombre" required autocomplete="name"></label>
-        <label>Email o WhatsApp<input name="contacto" required></label>
-        <label>Servicio
-          <select name="servicio">
-            <option>Producción completa</option>
-            <option>Beat</option>
-            <option>Grabación</option>
-            <option>Mezcla y master</option>
-            <option>Lanzamiento con el sello</option>
-          </select>
-        </label>
-        <label>Género<input name="genero" placeholder="Trap, RKT, R&amp;B…"></label>
-        <label class="full">Contanos tu proyecto<textarea name="mensaje" required placeholder="Idea, referencias, fechas…"></textarea></label>
-        <button class="btn" type="submit">Enviar consulta</button>
-      </form>
     </div>
   </section>
 </main>
@@ -195,9 +222,9 @@
   <div class="wrap">
     <span>© 2026 TRG PRODUCTIONS</span>
     <nav>
-      <a href="#" aria-label="Instagram">Instagram</a>
-      <a href="#" aria-label="YouTube">YouTube</a>
-      <a href="#" aria-label="Spotify">Spotify</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">Spotify</a>
     </nav>
   </div>
 </footer>
