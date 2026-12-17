@@ -11,6 +11,12 @@
         ],
         "createdAt": "2026-12-17T01:56:41.503Z",
         "reason": "Claude: genre ticker is a standard record-label idiom, aria-hidden and stopped under prefers-reduced-motion"
+      },
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-17T02:07:27.155Z",
+        "reason": "Claude: matches the bold geometric sans in the user's reference images (Downloads)"
       }
     ]
   }
