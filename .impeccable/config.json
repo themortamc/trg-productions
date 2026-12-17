@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T01:56:41.503Z",
+        "reason": "Claude: genre ticker is a standard record-label idiom, aria-hidden and stopped under prefers-reduced-motion"
+      }
+    ]
+  }
+}
