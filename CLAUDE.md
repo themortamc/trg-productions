@@ -3,7 +3,7 @@
 Sitio del sello y productora musical TRG (música urbana: trap, reggaetón, RKT, drill, R&B, cumbia). No tiene relación con mortups.
 
 - Sitio estático: todo en `index.html` (CSS y JS adentro), imágenes en `img/`. Sin build ni dependencias.
-- Deploy: Cloudflare Workers (`wrangler.jsonc`, assets = la carpeta). Cada push a `main` se publica en trg-productions.lautaby12.workers.dev.
+- Deploy MANUAL (no hay deploy por push): `npx wrangler deploy` desde la carpeta del repo. Publica en trg-productions.lautaby12.workers.dev. Lo que no va a la web va en `.assetsignore`.
 - Push directo a `main` permitido.
 - Textos de la web en voseo rioplatense.
 - Verificar: abrir `index.html` en el navegador (o el sitio publicado) y mirarlo en escritorio y celular antes de decir "listo".
